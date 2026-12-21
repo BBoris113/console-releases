@@ -1,0 +1,1 @@
+import{Ca as e,_c as t}from"./index-7U5_W7XI.js";var n=t();function r(){return(0,n.jsx)(`div`,{className:`fill`,style:{display:`grid`,placeItems:`center`},children:(0,n.jsx)(e,{icon:`eye-off`,title:`Not shown in a preview`,children:`Mail and chats live on each person's own computer, so they can't be previewed. Everything else on this screen is what they see.`})})}export{r as t};

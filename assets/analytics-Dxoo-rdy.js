@@ -1,0 +1,1 @@
+import{X as e,ft as t,rt as n}from"./index-7U5_W7XI.js";var r=e=>e.filter(n);function i(n){let r=Object.fromEntries(e.map(e=>[e,0]));for(let e of n)r[t(e)]++;return r}function a(e,t,n){let r=encodeURIComponent(e.id);return t===`hidden`?n===`hidden`?null:`/work/status/${r}`:`/work/clients/${r}/full`}export{r as n,i as r,a as t};

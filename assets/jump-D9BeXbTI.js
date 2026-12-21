@@ -1,0 +1,1 @@
+import{Ci as e,tn as t,wi as n,yn as r}from"./index-7U5_W7XI.js";var i=`leads.tab`,a=`leads.view`,o=null;function s(s={}){o=s.filter??null,n(i,`tracker`),n(a,{...r,...e(a,{}),preset:s.preset??`all`}),t(`/work/leads`)}var c=()=>o;function l(){o=null}export{c as a,s as i,a as n,l as r,i as t};
